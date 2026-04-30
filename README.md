@@ -2,7 +2,7 @@
 
 **The 6 context files every company needs before using AI.**
 
-Created by [Ali Mamujee](https://linkedin.com/in/alimamujee) · [The Moat Newsletter](https://themoatnewsletter.com)
+Created by [Ali Mamujee](https://linkedin.com/in/alimamujee) ·[Allenix](https://allenix.com) [The Moat Newsletter](https://themoatnewsletter.com)
 
 ---
 
